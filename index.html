@@ -324,10 +324,13 @@
 
             <div class="card-media">
 
-              <img
-                src="images/pictures-cover.jpg"
-                alt="Pictures portfolio"
-              >
+              <a href="work.html#pictures" aria-label="See my pictures">
+                <img
+                  src="images/carousel-1.jpg"
+                  alt="A picture from my work"
+                  onerror="this.closest('.card-media').style.display='none'"
+                >
+              </a>
 
             </div>
 
@@ -368,10 +371,13 @@
 
             <div class="card-media">
 
-              <img
-                src="images/posters-cover.jpg"
-                alt="Poster designs"
-              >
+              <a href="work.html#posters" aria-label="See my posters">
+                <img
+                  src="images/poster-showcase.jpg"
+                  alt="A poster from my work"
+                  onerror="this.closest('.card-media').style.display='none'"
+                >
+              </a>
 
             </div>
 
@@ -412,10 +418,17 @@
 
             <div class="card-media">
 
-              <img
-                src="images/videos-cover.jpg"
-                alt="Video projects"
-              >
+              <a href="work.html#videos" aria-label="See my videos">
+                <video
+                  muted
+                  playsinline
+                  webkit-playsinline
+                  preload="auto"
+                  src="videos/event%20video.mp4#t=0.5"
+                  aria-label="Preview of one of my videos"
+                  onerror="this.closest('.card-media').style.display='none'"
+                ></video>
+              </a>
 
             </div>
 
@@ -447,65 +460,6 @@
             </div>
 
           </article>
-
-
-        </div>
-
-
-
-        <!-- =========================
-             FEATURED VIDEO
-        ========================== -->
-
-        <div class="featured-video">
-
-
-          <div class="featured-video-text">
-
-            <p class="eyebrow">
-              Featured Video
-            </p>
-
-            <h3>
-              Event Highlights
-            </h3>
-
-            <p>
-
-              A glimpse into one of my video projects,
-              capturing event moments and atmosphere
-              through short-form visual storytelling.
-
-            </p>
-
-            <a
-              href="work.html#videos"
-              class="card-link"
-            >
-              See more videos →
-            </a>
-
-          </div>
-
-
-
-          <div class="featured-video-media">
-
-            <video
-              controls
-              preload="metadata"
-            >
-
-              <source
-                src="videos/event video.mp4"
-                type="video/mp4"
-              >
-
-              Your browser does not support the video tag.
-
-            </video>
-
-          </div>
 
 
         </div>
@@ -644,7 +598,7 @@
             </p>
 
             <h3 class="service-title">
-              Web Design
+              UI/UX Design
             </h3>
 
             <p>
@@ -815,7 +769,7 @@
           </span>
 
           <span>
-            Web Design
+            UI/UX Design
           </span>
 
           <span>

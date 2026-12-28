@@ -4767,7 +4767,7 @@ textarea:focus{
 .index-body .card-media img,
 .index-body .card-media video{
   width:100%;
-  height:340px;
+  height:230px;
   display:block;
   object-fit:cover;
   background:#1a0a0a;
@@ -4824,9 +4824,22 @@ textarea:focus{
   color:#460000;
 }
 
+.experience-when{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px 10px;
+  margin-bottom:14px;
+}
+
+.experience-card .experience-dates{
+  font-size:13px;
+  font-weight:600;
+  color:var(--muted);
+}
+
 .experience-card .experience-duration{
   display:inline-block;
-  margin-bottom:14px;
   padding:4px 12px;
   border-radius:999px;
   background:#460000;
@@ -4879,6 +4892,6 @@ textarea:focus{
 
   .index-body .card-media img,
   .index-body .card-media video{
-    height:280px;
+    height:230px;
   }
 }

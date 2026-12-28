@@ -4,23 +4,27 @@
 
 :root{
 
-  --bg: #fffdfc;
+  /* DEEP RED (#460000) + WHITE THEME
+     (the names "blush" and "rose" are old names. They now hold
+     light red tints and deep red. Change the codes to recolour the site.) */
+
+  --bg: #ffffff;
   --surface: #ffffff;
 
-  --ink: #1f1b1a;
-  --muted: #6d6462;
+  --ink: #231616;          /* main text */
+  --muted: #6f6262;        /* softer text */
 
-  --line: #efe9e6;
+  --line: #eee6e6;         /* thin borders */
 
-  --blush-50: #fcf3f5;
-  --blush-100: #f8e7ec;
-  --blush-300: #e7c6cf;
+  --blush-50: #fbf6f6;     /* lightest tint */
+  --blush-100: #f3e6e6;    /* light tint (pills, hover) */
+  --blush-300: #dcbcbc;    /* soft lines */
 
-  --rose: #c6798e;
-  --rose-deep: #a45a73;
+  --rose: #460000;         /* MAIN COLOUR (buttons, small labels) */
+  --rose-deep: #2e0000;    /* darker version (hover, links) */
 
   --shadow:
-    0 10px 30px rgba(31,27,26,0.08);
+    0 10px 30px rgba(40,10,10,0.10);
 
 }
 
@@ -47,11 +51,7 @@ body{
   margin: 0;
 
   background:
-    linear-gradient(
-      180deg,
-      var(--bg),
-      var(--blush-50)
-    );
+    #ffffff;
 
   color: var(--ink);
 
@@ -99,7 +99,7 @@ img{
 
 .section-alt{
 
-  background: #fffbfa;
+  background: #ffffff;
 
   border-top:
     1px solid var(--line);
@@ -165,7 +165,7 @@ img{
 
   font-size: 18px;
 
-  color: #463f3d;
+  color: #443737;
 
 }
 
@@ -286,7 +286,7 @@ img{
     blur(8px);
 
   background:
-    rgba(255,253,252,0.75);
+    rgba(255,255,255,0.75);
 
   border-bottom:
     1px solid var(--line);
@@ -328,7 +328,7 @@ img{
 .brand-mark{
 
   color:
-    var(--rose);
+    var(--rose-deep);
 
   font-size:
     18px;
@@ -339,12 +339,18 @@ img{
 .brand-text{
 
   font:
-    600 16px/1
-    "Inter",
-    sans-serif;
+    400 28px/1
+    "Pinyon Script",
+    "Brush Script MT",
+    cursive;
 
   letter-spacing:
-    0.02em;
+    0;
+
+  /* makes the thin script look bold.
+     Raise 0.8px for bolder, lower it for lighter. */
+  -webkit-text-stroke:
+    0.8px currentColor;
 
 }
 
@@ -352,7 +358,88 @@ img{
 .brand.small .brand-text{
 
   font-size:
-    14px;
+    22px;
+
+}
+
+
+/* Contact button in the menu: white text on deep red */
+
+.nav-list a.btn-primary{
+
+  color:
+    #fff;
+
+}
+
+
+/* =========================
+   NAME + FLOWER: DEEP WINE
+========================= */
+
+.brand-text,
+.brand-mark{
+
+  color:
+    #460000;
+
+}
+
+
+/* soft white glow in the top bar so the dark red stays readable
+   on the leopard pattern */
+
+.site-header .brand-text,
+.site-header .brand-mark{
+
+  text-shadow:
+    0 0 4px rgba(255,255,255,0.9),
+    0 0 10px rgba(255,255,255,0.7);
+
+}
+
+
+.site-header .brand-mark{
+
+  font-size:
+    24px;
+
+  -webkit-text-stroke:
+    0.8px currentColor;
+
+}
+
+
+/* =========================
+   HEADER: SEE-THROUGH LEOPARD PATTERN
+   (change opacity: 0.45 to make it lighter or stronger)
+========================= */
+
+.site-header::before{
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  inset:
+    0;
+
+  z-index:
+    -1;
+
+  /* the picture repeats at its real size, so it is never stretched */
+  background:
+    url("images/leopard-tile.jpg")
+    center top / auto
+    repeat;
+
+  opacity:
+    0.45;
+
+  pointer-events:
+    none;
 
 }
 
@@ -634,7 +721,7 @@ img{
     translateY(-6px);
 
   box-shadow:
-    0 24px 50px rgba(31,27,26,0.15);
+    0 24px 50px rgba(40,10,10,0.15);
 
 }
 
@@ -724,7 +811,7 @@ img{
     translateY(-6px);
 
   box-shadow:
-    0 24px 50px rgba(31,27,26,0.15);
+    0 24px 50px rgba(40,10,10,0.15);
 
 }
 
@@ -806,7 +893,7 @@ img{
     0 0 10px;
 
   color:
-    #463f3d;
+    #443737;
 
 }
 
@@ -891,7 +978,7 @@ img{
 .featured-video-text p{
 
   color:
-    #463f3d;
+    #443737;
 
 }
 
@@ -1054,7 +1141,7 @@ img{
     translateY(-5px);
 
   box-shadow:
-    0 20px 42px rgba(31,27,26,0.13);
+    0 20px 42px rgba(40,10,10,0.13);
 
 }
 
@@ -1078,7 +1165,7 @@ img{
     0 0 12px;
 
   color:
-    #463f3d;
+    #443737;
 
 }
 
@@ -1289,7 +1376,7 @@ img{
 .contact-copy p{
 
   color:
-    #463f3d;
+    #443737;
 
 }
 
@@ -1433,7 +1520,7 @@ textarea:focus{
     var(--rose);
 
   box-shadow:
-    0 0 0 4px rgba(198,121,142,0.12);
+    0 0 0 4px rgba(70,0,0,0.14);
 
 }
 
@@ -1715,7 +1802,7 @@ textarea:focus{
     translateY(-6px);
 
   box-shadow:
-    0 24px 50px rgba(31,27,26,0.15);
+    0 24px 50px rgba(40,10,10,0.15);
 
 }
 
@@ -1815,7 +1902,7 @@ textarea:focus{
     translateY(-6px);
 
   box-shadow:
-    0 24px 50px rgba(31,27,26,0.15);
+    0 24px 50px rgba(40,10,10,0.15);
 
 }
 
@@ -1954,7 +2041,7 @@ textarea:focus{
     scale(1.03);
 
   box-shadow:
-    0 18px 40px rgba(31,27,26,0.13);
+    0 18px 40px rgba(40,10,10,0.13);
 
 }
 
@@ -1976,7 +2063,7 @@ textarea:focus{
 .about-page-copy p{
 
   color:
-    #463f3d;
+    #443737;
 
 }
 
@@ -2037,7 +2124,7 @@ textarea:focus{
     14px;
 
   box-shadow:
-    0 5px 18px rgba(31,27,26,0.04);
+    0 5px 18px rgba(40,10,10,0.04);
 
   transition:
     transform 0.2s ease,
@@ -2052,7 +2139,7 @@ textarea:focus{
     translateY(-3px);
 
   box-shadow:
-    0 14px 30px rgba(31,27,26,0.08);
+    0 14px 30px rgba(40,10,10,0.08);
 
 }
 
@@ -2086,7 +2173,7 @@ textarea:focus{
 .education-section{
 
   background:
-    var(--blush-50);
+    #ffffff;
 
 }
 
@@ -2179,7 +2266,7 @@ textarea:focus{
     translateY(-4px);
 
   box-shadow:
-    0 22px 50px rgba(31,27,26,0.12);
+    0 22px 50px rgba(40,10,10,0.12);
 
 }
 
@@ -2359,7 +2446,7 @@ textarea:focus{
     12px;
 
   background:
-    #fffdfc;
+    #ffffff;
 
 }
 
@@ -2836,6 +2923,48 @@ textarea:focus{
 }
 
 
+/* work page: plain white background */
+
+.work-body{
+
+  background:
+    #ffffff;
+
+}
+
+
+.work-body .section-alt{
+
+  background:
+    #ffffff;
+
+}
+
+
+/* wide (landscape) work item: full width, not cropped */
+
+.work-gallery .work-item.wide{
+
+  grid-column:
+    1 / -1;
+
+}
+
+
+.work-gallery .work-item.wide img{
+
+  height:
+    auto;
+
+  object-fit:
+    contain;
+
+  background:
+    #fff;
+
+}
+
+
 /* =========================
    LIGHTBOX
 ========================= */
@@ -2869,7 +2998,7 @@ textarea:focus{
 .lightbox::backdrop{
 
   background:
-    rgba(31,27,26,0.85);
+    rgba(40,10,10,0.85);
 
 }
 
@@ -3029,6 +3158,868 @@ textarea:focus{
 
   transform:
     translateY(-50%);
+
+}
+
+
+/* =========================================================
+   WORK PAGE: SCRAPBOOK LOOK
+   deep wine paper + fur + ring binder, big script headings
+   (all of this only affects the Work page)
+========================================================= */
+
+/* --- deep wine "distressed paper" sections --- */
+
+.work-wine{
+
+  color:
+    #fff;
+
+  background-color:
+    #460000;
+
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 12% 0%, rgba(130,28,28,0.55), transparent 55%),
+    radial-gradient(ellipse at 92% 100%, rgba(12,0,0,0.55), transparent 55%);
+
+}
+
+
+/* --- fur sections with the silver ring binder along the top --- */
+
+.work-fur{
+
+  position:
+    relative;
+
+  color:
+    #fff;
+
+  background:
+    linear-gradient(rgba(35,8,4,0.34), rgba(35,8,4,0.34)),
+    url("images/fur-tile.jpg")
+    center top / 1600px auto
+    repeat;
+
+}
+
+
+.work-category.work-fur{
+
+  padding-top:
+    150px;
+
+}
+
+
+.work-fur::before{
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    0;
+
+  left:
+    0;
+
+  right:
+    0;
+
+  height:
+    112px;
+
+  background:
+    url("images/rings.png")
+    repeat-x left top / auto 108px;
+
+  pointer-events:
+    none;
+
+  z-index:
+    2;
+
+}
+
+
+/* --- big white script headings --- */
+
+.work-body .work-hero h1,
+.work-body .work-category .section-head h2{
+
+  margin:
+    0 0 8px;
+
+  font:
+    400 clamp(54px, 8vw, 92px)/1.05
+    "Pinyon Script",
+    "Brush Script MT",
+    cursive;
+
+  letter-spacing:
+    0;
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 14px rgba(0,0,0,0.35);
+
+}
+
+
+.work-wine .eyebrow,
+.work-fur .eyebrow{
+
+  color:
+    rgba(255,255,255,0.85);
+
+}
+
+
+.work-wine .section-subtitle,
+.work-fur .section-subtitle{
+
+  color:
+    rgba(255,255,255,0.92);
+
+  text-shadow:
+    0 1px 6px rgba(0,0,0,0.45);
+
+}
+
+
+.work-hero .back-link{
+
+  color:
+    #fff;
+
+}
+
+
+.work-hero .back-link:hover{
+
+  color:
+    #f3e6e6;
+
+}
+
+
+/* --- photo / poster collage: square corners, natural shapes --- */
+
+.work-body .work-gallery{
+
+  display:
+    block;
+
+  column-count:
+    3;
+
+  column-gap:
+    12px;
+
+}
+
+
+.work-body .work-item{
+
+  display:
+    block;
+
+  break-inside:
+    avoid;
+
+  margin:
+    0 0 12px;
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  background:
+    #fff;
+
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.35);
+
+}
+
+
+.work-body .work-item img,
+.work-body .poster-gallery .work-item img{
+
+  width:
+    100%;
+
+  height:
+    auto;
+
+}
+
+
+.work-body .work-gallery .work-item.wide{
+
+  column-span:
+    all;
+
+}
+
+
+.work-body .work-caption{
+
+  color:
+    var(--ink);
+
+  background:
+    #fff;
+
+}
+
+
+.work-body .work-caption span{
+
+  color:
+    var(--muted);
+
+}
+
+
+/* --- videos and project cards sit on white cards --- */
+
+.work-body .video-item,
+.work-body .card{
+
+  border-radius:
+    0;
+
+  color:
+    var(--ink);
+
+  border:
+    0;
+
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.35);
+
+}
+
+
+.work-body .video-item video{
+
+  border-radius:
+    0;
+
+}
+
+
+/* =========================================================
+   ABOUT PAGE: SCRAPBOOK LOOK
+   (re-uses the wine and fur sections from the Work page)
+========================================================= */
+
+.scrapbook .work-fur{
+
+  padding-top:
+    150px;
+
+}
+
+
+/* script headings */
+
+.scrapbook .about-page-copy h1,
+.scrapbook .section-head h2{
+
+  margin:
+    0 0 14px;
+
+  font:
+    400 clamp(58px, 8vw, 96px)/1.02
+    "Pinyon Script",
+    "Brush Script MT",
+    cursive;
+
+  letter-spacing:
+    0;
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 14px rgba(0,0,0,0.35);
+
+}
+
+
+/* white text on the wine and fur backgrounds */
+
+.scrapbook .work-wine .eyebrow,
+.scrapbook .work-fur .eyebrow{
+
+  color:
+    rgba(255,255,255,0.85);
+
+}
+
+
+.scrapbook .about-page-copy p,
+.scrapbook .personal-note p,
+.scrapbook .section-subtitle{
+
+  color:
+    rgba(255,255,255,0.92);
+
+  text-shadow:
+    0 1px 6px rgba(0,0,0,0.35);
+
+}
+
+
+.scrapbook .personal-note h2{
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 12px rgba(0,0,0,0.4);
+
+}
+
+
+.scrapbook .about-page-hero .back-link{
+
+  color:
+    #fff;
+
+}
+
+
+/* framed photo with a metal clip */
+
+.scrapbook .photo-frame{
+
+  position:
+    relative;
+
+  padding:
+    22px;
+
+  background:
+    linear-gradient(rgba(35,8,4,0.18), rgba(35,8,4,0.18)),
+    url("images/fur-tile.jpg")
+    center / 900px auto;
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.45);
+
+}
+
+
+.scrapbook .photo-frame .photo-main{
+
+  display:
+    block;
+
+  width:
+    260px;
+
+  height:
+    330px;
+
+  object-fit:
+    cover;
+
+  object-position:
+    center top;
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.5);
+
+  transform:
+    none;
+
+}
+
+
+.scrapbook .photo-frame .photo-clip{
+
+  position:
+    absolute;
+
+  top:
+    -44px;
+
+  left:
+    50%;
+
+  z-index:
+    3;
+
+  width:
+    120px;
+
+  height:
+    auto;
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  box-shadow:
+    none;
+
+  transform:
+    translateX(-50%);
+
+  filter:
+    drop-shadow(0 6px 8px rgba(0,0,0,0.5));
+
+}
+
+
+/* white cards stay readable on the dark backgrounds */
+
+.scrapbook .background-item,
+.scrapbook .education-card{
+
+  color:
+    var(--ink);
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.35);
+
+}
+
+
+.scrapbook .education-logo{
+
+  box-shadow:
+    none;
+
+}
+
+
+.scrapbook .education-timeline::before{
+
+  background:
+    rgba(255,255,255,0.35);
+
+}
+
+
+@media (max-width: 1024px){
+
+  .work-body .work-gallery{
+
+    column-count:
+      2;
+
+  }
+
+}
+
+
+@media (max-width: 720px){
+
+  .work-body .work-gallery{
+
+    column-count:
+      1;
+
+  }
+
+  .work-category.work-fur,
+  .scrapbook .work-fur{
+
+    padding-top:
+      130px;
+
+  }
+
+  .scrapbook .photo-frame .photo-main{
+
+    width:
+      220px;
+
+    height:
+      280px;
+
+  }
+
+  .work-fur::before{
+
+    height:
+      92px;
+
+    background-size:
+      auto 88px;
+
+  }
+
+}
+
+
+/* =========================================================
+   HOMEPAGE: SCRAPBOOK LOOK
+   (wine and fur sections, white cards, script headings)
+========================================================= */
+
+.index-body .hero{
+
+  padding:
+    70px 0 80px;
+
+}
+
+
+.index-body .hero-copy h1{
+
+  margin:
+    0 0 20px;
+
+  font:
+    600 clamp(42px, 6vw, 68px)/1.08
+    "Playfair Display",
+    serif;
+
+  letter-spacing:
+    -0.02em;
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 14px rgba(0,0,0,0.3);
+
+}
+
+
+.index-body .lead{
+
+  color:
+    rgba(255,255,255,0.92);
+
+}
+
+
+.index-body .hero-highlights{
+
+  color:
+    rgba(255,255,255,0.85);
+
+}
+
+
+.index-body .hero-highlights li::before{
+
+  color:
+    #fff;
+
+}
+
+
+/* buttons on the wine background */
+
+.index-body .work-wine .btn-primary{
+
+  background:
+    #fff;
+
+  color:
+    #460000;
+
+}
+
+
+.index-body .work-wine .btn-primary:hover{
+
+  background:
+    #f3e6e6;
+
+}
+
+
+.index-body .work-wine .btn-ghost{
+
+  color:
+    #fff;
+
+  border-color:
+    rgba(255,255,255,0.6);
+
+}
+
+
+.index-body .work-wine .btn-ghost:hover{
+
+  background:
+    rgba(255,255,255,0.14);
+
+}
+
+
+/* framed photos with the clip */
+
+.index-body .hero-media .photo-main{
+
+  width:
+    300px;
+
+  height:
+    380px;
+
+}
+
+
+.index-body .about-media .photo-main{
+
+  width:
+    240px;
+
+  height:
+    300px;
+
+}
+
+
+/* about preview text */
+
+.index-body .about-copy h2{
+
+  margin:
+    0 0 14px;
+
+  font:
+    400 clamp(54px, 7vw, 84px)/1.02
+    "Pinyon Script",
+    "Brush Script MT",
+    cursive;
+
+  letter-spacing:
+    0;
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 14px rgba(0,0,0,0.4);
+
+}
+
+
+.index-body .about-copy p{
+
+  color:
+    rgba(255,255,255,0.95);
+
+  text-shadow:
+    0 1px 8px rgba(0,0,0,0.5);
+
+}
+
+
+.index-body .about-more-link{
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 1px 8px rgba(0,0,0,0.5);
+
+}
+
+
+.index-body .about-more-link:hover{
+
+  color:
+    #f3e6e6;
+
+}
+
+
+/* white cards with square corners */
+
+.index-body .card,
+.index-body .featured-video{
+
+  color:
+    var(--ink);
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.35);
+
+}
+
+
+.index-body .featured-video-media video{
+
+  border-radius:
+    0;
+
+}
+
+
+.index-body .card .eyebrow,
+.index-body .featured-video .eyebrow,
+.index-body .contact-form .eyebrow{
+
+  color:
+    var(--rose);
+
+  text-shadow:
+    none;
+
+}
+
+
+/* skills pills */
+
+.index-body .skills span{
+
+  background:
+    #fff;
+
+  color:
+    #460000;
+
+  border:
+    0;
+
+}
+
+
+.index-body .skills span:hover{
+
+  background:
+    #f3e6e6;
+
+  color:
+    #460000;
+
+}
+
+
+/* contact on fur */
+
+.index-body .contact-copy h2{
+
+  margin:
+    0 0 14px;
+
+  font:
+    400 clamp(54px, 7vw, 84px)/1.02
+    "Pinyon Script",
+    "Brush Script MT",
+    cursive;
+
+  letter-spacing:
+    0;
+
+  color:
+    #fff;
+
+  text-shadow:
+    0 2px 14px rgba(0,0,0,0.4);
+
+}
+
+
+.index-body .contact-copy{
+
+  text-shadow:
+    0 1px 8px rgba(0,0,0,0.55);
+
+}
+
+
+.index-body .contact-copy p{
+
+  color:
+    rgba(255,255,255,0.95);
+
+}
+
+
+.index-body .contact-list .label{
+
+  color:
+    rgba(255,255,255,0.8);
+
+}
+
+
+.index-body .contact-list a{
+
+  color:
+    #fff;
+
+  text-decoration:
+    underline;
+
+}
+
+
+.index-body .contact-form{
+
+  border:
+    0;
+
+  border-radius:
+    0;
+
+  box-shadow:
+    0 10px 26px rgba(0,0,0,0.35);
+
+}
+
+
+@media (max-width: 720px){
+
+  .index-body .hero-media .photo-main{
+
+    width:
+      230px;
+
+    height:
+      290px;
+
+  }
+
+  .index-body .about-media .photo-main{
+
+    width:
+      200px;
+
+    height:
+      250px;
+
+  }
 
 }
 
@@ -3483,4 +4474,172 @@ textarea:focus{
 
   }
 
+} 
+
+/* ---- photo: back to the arch shape, no fur border ---- */
+
+.scrapbook .photo-frame{
+  padding:0;
+  background:none;
+  box-shadow:none;
+}
+
+.scrapbook .photo-frame .photo-main{
+  border:5px solid #f3e6e6;
+  border-radius:150px 150px 20px 20px;
+  box-shadow:0 14px 34px rgba(0,0,0,0.35);
+}
+
+.index-body .hero-media .photo-main{
+  width:310px;
+  height:390px;
+}
+
+.index-body .about-media .photo-main{
+  width:250px;
+  height:310px;
+  border-radius:125px 125px 20px 20px;
+}
+
+.scrapbook .photo-frame .photo-clip{
+  top:-34px;
+  width:100px;
+}
+
+/* ---- top bar: new leopard tile ---- */
+
+.site-header::before{
+  background:url("images/leopard-pattern.jpg") center top / 300px auto repeat;
+  opacity:0.5;
+}
+
+
+/* ---- photo: original size, no border ---- */
+
+.scrapbook .photo-frame .photo-main{
+  border:0;
+  box-shadow:none;
+}
+
+.index-body .hero-media .photo-main{
+  width:360px;
+  height:460px;
+  border-radius:180px 180px 20px 20px;
+}
+
+.index-body .about-media .photo-main{
+  width:300px;
+  height:380px;
+  border-radius:150px 150px 20px 20px;
+}
+
+
+/* ---- ruffle ribbon down the side of the first section ---- */
+
+.index-body .hero{
+  position:relative;
+  overflow:hidden;
+}
+
+.index-body .hero::after{
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  left:0;
+  width:64px;
+  background:url("images/ruffle.png") left top / 64px auto repeat-y;
+  transform:scaleX(-1);
+  transform-origin:center;
+  filter:drop-shadow(0 0 6px rgba(0,0,0,0.35));
+  pointer-events:none;
+  z-index:2;
+}
+
+@media (max-width:700px){
+  .index-body .hero::after{ width:38px; background-size:38px auto; }
+}
+
+
+/* ruffle ribbon on the right side too */
+
+.index-body .hero::before{
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  right:0;
+  width:64px;
+  background:url("images/ruffle.png") left top / 64px auto repeat-y;
+  filter:drop-shadow(0 0 6px rgba(0,0,0,0.35));
+  pointer-events:none;
+  z-index:2;
+}
+
+@media (max-width:700px){
+  .index-body .hero::before{ width:38px; background-size:38px auto; }
+}
+
+
+/* ---- top bar: fully see-through, sits on top of the first section ---- */
+
+.site-header{
+  position:absolute;
+  left:0;
+  right:0;
+  top:0;
+  width:100%;
+  background:transparent;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+  border-bottom:0;
+}
+
+.site-header::before{
+  display:none;
+}
+
+.site-header .brand-text,
+.site-header .brand-mark{
+  color:#fff;
+  text-shadow:0 2px 10px rgba(0,0,0,0.35);
+}
+
+@media (min-width:721px){
+  .site-header .nav-list a{
+    color:#fff;
+  }
+
+  .site-header .nav-list a.active-nav,
+  .site-header .nav-list a:hover{
+    background:rgba(255,255,255,0.18);
+    color:#fff !important;
+  }
+
+  .site-header .nav-list a.btn-primary{
+    background:#fff;
+    color:#460000 !important;
+  }
+}
+
+/* phone: the dropdown is white, so its links stay dark; the menu button is white */
+@media (max-width:720px){
+  .site-header .nav-toggle-bar{
+    background:#fff;
+  }
+}
+
+/* give the first section room so nothing hides under the bar */
+.index-body .hero{ padding-top:150px; }
+.work-hero{ padding-top:140px; }
+.about-page-hero{ padding-top:140px; }
+
+
+/* ---- top bar follows you down the page ---- */
+
+.site-header{
+  position:fixed;
+  background:rgba(70,0,0,0.55);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
 }

@@ -29,6 +29,9 @@
        image: "images/project1.jpg",              <- optional
        link: "https://example.com" }              <- optional
 
+   WIDE IMAGES (like a 1920x1080 slide): add  wide: true  to the item
+   and it will show full width instead of a small square.
+
    Tip: if a file name is wrong or the file is missing,
    that item is simply skipped instead of showing a broken image.
    ===================================================== */
@@ -36,6 +39,20 @@
 const WORK = {
 
   pictures: [
+    {
+      src: "images/instagram-carousel-1.jpg",
+      alt: "Instagram carousel post with four slides about ODM and OEM",
+      title: "Instagram Carousel: ODM & OEM",
+      caption: "Social media carousel design",
+      wide: true
+    },
+    {
+      src: "images/instagram-carousel-2.jpg",
+      alt: "Instagram carousel post with three slides about formulation and packaging",
+      title: "Instagram Carousel: Formulation & Packaging",
+      caption: "Social media carousel design",
+      wide: true
+    },
     { src: "images/picture1.jpg", alt: "Photography 1" },
     { src: "images/picture2.jpg", alt: "Photography 2" },
     { src: "images/picture3.jpg", alt: "Photography 3" },
@@ -157,7 +174,7 @@ const WORK = {
 
     items.forEach((item, n) => {
 
-      const card = el("article", "work-item");
+      const card = el("article", item.wide ? "work-item wide" : "work-item");
       const button = el("button", "work-thumb");
       button.type = "button";
       button.setAttribute(

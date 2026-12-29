@@ -4895,3 +4895,44 @@ textarea:focus{
     height:230px;
   }
 }
+
+
+/* ---- homepage "about me" photo: show the whole picture, nothing cropped ---- */
+
+.index-body .about-media .photo-main{
+  width:320px;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  border:8px solid #fff;
+  border-radius:18px;
+  box-shadow:0 14px 34px rgba(0,0,0,0.35);
+}
+
+@media (max-width:720px){
+  .index-body .about-media .photo-main{
+    width:270px;
+    height:auto;
+    border-radius:18px;
+  }
+}
+
+
+/* ---- About page photo: show the whole picture, nothing cropped ---- */
+
+.about-page-hero .photo-frame .photo-main{
+  width:320px;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  border:8px solid #fff;
+  border-radius:18px;
+  box-shadow:0 14px 34px rgba(0,0,0,0.35);
+}
+
+@media (max-width:720px){
+  .about-page-hero .photo-frame .photo-main{
+    width:270px;
+    height:auto;
+  }
+}

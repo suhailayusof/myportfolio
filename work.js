@@ -78,13 +78,18 @@ const WORK = {
     { src: "images/picture4.jpg", alt: "Photography 4" },
     { src: "images/picture5.jpg", alt: "Photography 5" },
     { src: "images/picture6.jpg", alt: "Photography 6" },
-    { src: "images/poster1.jpg", alt: "Poster 1" },
     { src: "images/poster2.jpg", alt: "Poster 2" },
     { src: "images/poster3.jpg", alt: "Poster 3" },
     { src: "images/poster4.jpg", alt: "Poster 4" },
     { src: "images/poster5.jpg", alt: "Poster 5" },
     { src: "images/poster6.jpg", alt: "Poster 6" },
-    { src: "images/poster7.jpg", alt: "Poster 7" }
+    {
+      src: "images/cafe-poster.jpg",
+      alt: "Moonbean Cafe strawberry hojicha latte promotional poster shown flat and in two mockups",
+      title: "Cafe Promotional Poster",
+      caption: "Poster design with mockups",
+      wide: true
+    }
     // ADD MORE POSTERS HERE
   ],
 

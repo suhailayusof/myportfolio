@@ -83,7 +83,8 @@ const WORK = {
     { src: "images/poster3.jpg", alt: "Poster 3" },
     { src: "images/poster4.jpg", alt: "Poster 4" },
     { src: "images/poster5.jpg", alt: "Poster 5" },
-    { src: "images/poster6.jpg", alt: "Poster 6" }
+    { src: "images/poster6.jpg", alt: "Poster 6" },
+    { src: "images/poster7.jpg", alt: "Poster 7" }
     // ADD MORE POSTERS HERE
   ],
 

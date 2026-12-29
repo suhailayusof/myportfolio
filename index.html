@@ -67,6 +67,27 @@
       .index-body .card-media img,
       .index-body .card-media video{ height:230px; }
     }
+
+    /* homepage "about me" photo: original picture, no frame, nothing cropped */
+    .index-body .about-media .photo-frame{
+      padding:0;
+      background:none;
+      box-shadow:none;
+      border:0;
+    }
+    .index-body .about-media .photo-frame .photo-clip{
+      display:none;
+    }
+    .index-body .about-media .photo-frame .photo-main{
+      width:min(100%,380px);
+      height:auto;
+      max-width:100%;
+      object-fit:contain;
+      border:0;
+      border-radius:0;
+      box-shadow:none;
+      display:block;
+    }
   </style>
 </head>
 
@@ -929,7 +950,7 @@
               </span>
 
               <a
-                href="OneDrive/Libraries/Documents/resume/resume.pdf"
+                href="resume/resume.pdf"
                 target="_blank"
                 rel="noopener"
               >

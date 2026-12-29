@@ -89,6 +89,13 @@ const WORK = {
       title: "Cafe Promotional Poster",
       caption: "Poster design with mockups",
       wide: true
+    },
+    {
+      src: "images/magazine-cover.jpg",
+      alt: "The Art of Her magazine cover design shown flat, in hands and on a tablet",
+      title: "Magazine Cover Mock-up Design",
+      caption: "Magazine cover design with mockups",
+      wide: true
     }
     // ADD MORE POSTERS HERE
   ],
